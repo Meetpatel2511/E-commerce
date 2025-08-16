@@ -1,0 +1,164 @@
+.best-products {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px;
+  justify-content: center;
+  background-color: black;
+}
+
+.best-title {
+  color: white;
+  background-color: black;
+  text-align: left;
+  font-size: 35px;
+  padding-left: 30px;
+  padding-bottom: 10px;
+  font-weight: 500;
+}
+
+.best-products-cards {
+  width: 390px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.best-products-cards:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+
+.best-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.best-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.best-products-cards:hover .best-image img {
+  transform: scale(1.08);
+}
+
+
+.best-badge {
+  position: absolute;
+  top: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  border-radius: 4px;
+}
+
+.best-badge.new-one {
+  left: 10px;
+  background-color: #f44336;
+}
+
+.best-badge.best-discount {
+  right: 10px;
+  background-color: #4caf50;
+}
+
+/* === Product Info === */
+.best-product-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.best-rating {
+  color: #f8b400;
+  font-size: 14px;
+}
+
+.bs-reviews {
+  color: #555;
+  margin-left: 6px;
+  font-size: 13px;
+}
+
+.bs-product-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 4px 0;
+  color: #222;
+}
+
+.bs-product-price {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bs-product-price .bs-current {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.bs-product-price .bs-old {
+  text-decoration: line-through;
+  font-size: 14px;
+  color: #888;
+}
+
+/* === Colors === */
+.bs-colors {
+  display: flex;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.bs-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+/* === Buttons === */
+.bs-add-cart,
+.bs-see-all {
+  margin-top: 8px;
+  padding: 8px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bs-add-cart {
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.bs-add-cart:hover {
+  background: #f2f2f2;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.bs-see-all {
+  background: red;
+  color: white;
+  border: none;
+}
+
+.bs-see-all:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}

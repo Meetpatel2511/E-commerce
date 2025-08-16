@@ -1,0 +1,32 @@
+.shop-container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  background: #f5f5f5;
+}
+
+.display-products {
+    width: 100%;
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.shop-main{
+    width: 90%;
+}
+
+.shop-search input {
+  width: 300px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.shop-search input:focus {
+  outline: none;
+  border-color: #333;
+}
